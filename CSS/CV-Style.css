@@ -1,0 +1,132 @@
+body {
+    margin: 0%;
+    padding: 0%;
+}
+
+#MainContainer {
+    background-color: rgb(20, 80, 137);
+    /*background-image: url('..\image\pfp.jpg');*/
+    margin: 1%;
+    padding: 2%;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#NAME_Bracket {
+    color: darkgray;
+}
+
+#Navn {
+    color: black;
+    text-align: center;
+    font-size: xx-large;
+    text-decoration: none;
+}
+
+#ProfileIMG {
+    border-radius: 95px;
+    margin-left: 60%;
+    position: absolute;
+    /*padding-left: 65%;
+    padding-top: 0px;*/
+    width: 18%;
+    height: 35%;
+    z-index: 1;
+}
+
+#PersonaliaHeader,
+#OmMegHeader,
+#UtdanningHeader,
+#JobbHeader,
+#SpråkHeader,
+#HobbyHeader,
+#InteresserHeader,
+#ReferanserHeader,
+#VedleggHeader {
+    padding: 1%;
+    border-radius: 30% 30% 30% 30%;
+    background-color: #5B7FC5;
+    color: black;
+    text-align: center;
+    font-size: x-large;
+    text-decoration: none;
+    margin: 0;
+}
+
+#PersonaliaBox,
+#OmMegBox,
+#UtdanningBox,
+#SpråkBox,
+#HobbyBox,
+#InteresserBox,
+#ReferanserBox,
+#VedleggBox {
+    margin-left: 2%;
+    margin-right: 2%;
+    padding: 0%;
+    border-radius: 40%;
+    background-color: #3A8DEF;
+    text-align: left;
+    font-size: x-large;
+    text-decoration: none;
+    display: flex;
+    flex-direction: row;
+}
+
+#Personalia,
+#OmMeg,
+#Utdanning,
+#Språk,
+#Hobby,
+#Interesser,
+#Referanser,
+#Vedlegg {
+    border-radius: 10%;
+    color: black;
+    text-align: left;
+    font-size: large;
+    text-decoration: none;
+}
+
+#JobbCell {
+    margin: 0;
+    padding: 0%;
+    background-color: #4462a3;
+    color: black;
+    text-align: left;
+    font-size: x-large;
+    text-decoration: none;
+}
+
+#JobbBox {
+    padding: 0%;
+    border-radius: 5%;
+    background-color: #3A8DEF;
+    text-align: left;
+    font-size: x-large;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+}
+
+#Jobb {
+    margin: 0px;
+    padding: 10px;
+    color: black;
+    text-align: left;
+    font-size: large;
+    text-decoration: none;
+    font-weight: bold;
+
+}
+
+#JobbInfo {
+    border-radius: 35%;
+    margin-left: 25px;
+    margin-right: 25px;
+    padding: 10px;
+    background-color: #5B7FC5;
+    color: black;
+    text-align: center;
+    font-size: medium;
+    text-decoration: none;
+}
